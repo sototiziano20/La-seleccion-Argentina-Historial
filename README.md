@@ -1,4 +1,4 @@
-# La Selección Argentina en números ⚽
+# La Selección Argentina
 
 Análisis exploratorio de los 1.077 partidos de la Selección Argentina a lo largo de su historia, hecho con Python (pandas, NumPy y matplotlib) a partir de un dataset público de Kaggle. Responde cuatro preguntas: cómo le fue en general, cómo cambió su rendimiento por década, contra quién jugó más y cuánto pesa la localía.
 
